@@ -7,7 +7,7 @@ type PostDetailsProps = {
 };
 
 export default async function PostDetails({ params }: PostDetailsProps) {
-  const { id } = params; // ✅ no 'await' needed
+  const { id } = params; 
   const model = await getModelsById(id);
 
   return (
