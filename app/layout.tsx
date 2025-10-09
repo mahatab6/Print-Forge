@@ -2,6 +2,7 @@
 import NavbarPage from "./components/navbar";
 import "./globals.css";
 import { Albert_Sans, Montserrat_Alternates } from "next/font/google"
+import { RootLayoutProps } from "./typs";
 
 const albertSans = Albert_Sans({
   subsets: ["latin"],
@@ -18,9 +19,7 @@ const montserratAlternates = Montserrat_Alternates({
 
 export default function RootLayout({
   children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+}: RootLayoutProps) {
   return (
     <html lang="en">
       <body className={`${albertSans.className} ${montserratAlternates.variable}`}>

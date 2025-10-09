@@ -1,3 +1,4 @@
+import Link from "next/link";
 
 export default function NavbarPage() {
   return (
@@ -7,8 +8,9 @@ export default function NavbarPage() {
         </div>
         <div>
             <ul className="flex gap-2">
-                <li>3D MODELS</li>
-                <li>About</li>
+                <li><Link href={'/'}>Home</Link></li>
+                <li><Link href={'/3d-models'}>3D MODELS</Link></li>
+                <li><Link href={'/about'}>About</Link></li>
             </ul>
         </div>
     </div>
